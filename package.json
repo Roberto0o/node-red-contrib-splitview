@@ -1,0 +1,15 @@
+{
+  "name": "node-red-contrib-splitview",
+  "version": "0.1.1",
+  "description": "Display two Node-RED flows side by side or one above the other.",
+  "keywords": ["node-red", "node-red-plugin", "node-red-contrib", "editor", "split-view", "flows"],
+  "license": "MIT",
+  "author": "Robert W. (Robert0)",
+  "engines": { "node": ">=22.9" },
+  "scripts": { "test": "node --check resources/splitview.js" },
+  "files": ["splitview.html", "resources", "README.md", "LICENSE", "CHANGELOG.md"],
+  "node-red": {
+    "version": ">=5.0.0",
+    "plugins": { "splitview": "splitview.html" }
+  }
+}
